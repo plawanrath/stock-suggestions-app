@@ -26,7 +26,7 @@ const schema = {
         },
     },
     required: ["stocks", "market_sentiment"],
-};
+} as any;
 
 export async function analyzeAndSummarize(posts: any[]) {
     const model = genAI.getGenerativeModel({
