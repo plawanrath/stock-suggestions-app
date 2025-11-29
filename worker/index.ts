@@ -25,7 +25,7 @@ async function main() {
 
     // 3. Crawl Reddit
     console.log('Fetching top posts...');
-    const posts = await getTopPosts(subredditNames);
+    const posts = await getTopPosts(subredditNames, 30);
     console.log(`Fetched ${posts.length} posts.`);
 
     if (posts.length === 0) {
